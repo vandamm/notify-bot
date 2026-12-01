@@ -15,6 +15,10 @@
     {
       "pattern": "ping.vansach.me",
       "custom_domain": true
+    },
+    {
+      "pattern": "18xx-bot.vansach.me/*",
+      "zone_name": "vansach.me"
     }
   ],
   "kv_namespaces": [
